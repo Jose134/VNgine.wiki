@@ -1,5 +1,3 @@
-# Home
-
 Welcome to VNgine's wiki! Here you can find all the information required to make a game using VNgine.\
 VNgine is nothing more than a script written in JS and a CSS stylesheet. The target is to make it as simple as possible to integrate your Visual Novel into a website.
 
