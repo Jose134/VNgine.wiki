@@ -2,8 +2,7 @@ Welcome to VNgine's wiki! Here you can find all the information required to make
 VNgine is nothing more than a script written in JS and a CSS stylesheet. The target is to make it as simple as possible to integrate your Visual Novel into a website.
 
 # Index
-  - Introduction
-  - Quick start
+  - [Quick start](https://github.com/Jose134/VNgine/wiki/Quickstart)
   - The game file:
     - Properties list
     - Character Object
