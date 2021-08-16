@@ -3,23 +3,23 @@ VNgine is nothing more than a script written in JS and a CSS stylesheet. The tar
 
 # Index
   - [Quick start](https://github.com/Jose134/VNgine/wiki/Quickstart)
-  - The game file:
-    - Properties list
-    - Character Object
-    - Node Object
-    - Dialog Object
-    - Decision Object
-    - Input Object
-    - Logic Branching Object
-  - Sound:
+  - [The game file](https://github.com/Jose134/VNgine/wiki/The-game-file)
+    - The Game Object
+  - Character Object
+  - Node Object
+  - Dialog Object
+  - Decision Object
+  - Input Object
+  - Logic Branching Object
+  - Sound
     - Background music
     - Sound effects
     - UI Sound effects
-  - Game-specific variables:
+  - Game-specific variables
     - Creating a custom variable
     - Reading custom variables
     - Modifying custom variables
-  - Customization:
+  - Customization
     - VNgine's logo
     - Game's title
     - Backgrounds
