@@ -20,8 +20,8 @@ VNgine is nothing more than a script written in JS and a CSS stylesheet. The tar
     - Reading custom variables
     - Modifying custom variables
   - [Customization](https://github.com/Jose134/vngine/wiki/Customization)
-    - VNgine's logo
-    - Game's title
-    - Backgrounds
-    - Color palette
-    - "Advanced" CSS customization
+    - [VNgine's logo](https://github.com/Jose134/vngine/wiki/Customization#VNgines-Logo)
+    - [Game's title](https://github.com/Jose134/vngine/wiki/Customization#Games-Title)
+    - [Backgrounds](https://github.com/Jose134/vngine/wiki/Customization#Backgrounds)
+    - [Color palette](https://github.com/Jose134/vngine/wiki/Customization#Color-Palette)
+    - ["Advanced" CSS customization](https://github.com/Jose134/vngine/wiki/Customization#Advanced-Customization-with-CSS)
