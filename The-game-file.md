@@ -48,6 +48,10 @@ The game.json file is a javascript file containing single variable which must be
 > - **uiAudio: *Object*** \
   Every property of this object will override one of the defaults sounds for the UI. For more information check the UI Sound effects section of the [Sound](https://github.com/Jose134/vngine/wiki/Sound) page of this wiki.
 
+> - **menuMusic: *String*** \
+  Defines the audio track to use as music in the menu screen. \
+  Check the background music section of the [Sound](https://github.com/Jose134/vngine/wiki/Sound#Background-Music) page of this wiki for more information.
+
 > - **customVariables: *Object*** \
   Every property of this object will be a user-defined variable that you can use in the game. For more information check the [Game-specific variables](https://github.com/Jose134/vngine/wiki/Game-specific-variables) page of this wiki. 
 
