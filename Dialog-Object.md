@@ -1,6 +1,6 @@
 Dialog objects store the information needed to execute one part of the dialog. Every time the user clicks the next Dialog Object will be executed.
 
-## Dialog Object Properties List
+## Decision Object Properties List
 
 > - **autosave: *bool*** \
     If set to true, will save the game on the Autosave savefile.
@@ -19,7 +19,8 @@ Dialog objects store the information needed to execute one part of the dialog. E
 > - **playMusic: *String (filename inside audio folder in res)*** \
     Specifies the filename of an audio file to play as music. \
     NOTE: This file must be located inside the audio folder of the game's resources directory. \
-    NOTE: You can place the file within subfolder of said directory and refer to it such as, for example, "music/action.mp3"
+    NOTE: You can place the file within subfolder of said directory and refer to it such as, for example, "music/action.mp3" \
+    NOTE: Settings this property to an empty string will stop the currently playing music.
 
 > - **changeCharacterPicture: *\[Object\]*** \
     Array of objects defining the new images for every character. \
