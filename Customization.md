@@ -8,8 +8,8 @@ VNgine by default shows its logo on the menu screen. You can disable it using th
 
 If you don't want to remove the logo but it doesn't look great over your background. There are both light and a dark versions available. You can choose one with the ``VNgineLogoVersion`` of the [Game Object](https://github.com/Jose134/VNgine/wiki/The-game-file#Game-Object-Properties-List).
 
-![Logo Dark](/img/Powered%20by%20VNgine%20Dark%20with%20BG.png)
-![Logo Light](/img/Powered%20by%20VNgine%20Light%20with%20BG.png)
+![Logo Dark](/img/Powered-by-VNgine-Dark-with-BG.png)
+![Logo Light](/img/Powered-by-VNgine-Light-with-BG.png)
 
 > :warning: Please notice that dark and light refers to the text color, NOT to the background color.
 
