@@ -1,6 +1,6 @@
 One of the biggests strengths of VNgine is that it allows you to customize every single element you can see in the screen.
 
-There's some properties in the [Game Object](https://github.com/Jose134/VNgine/wiki/The-game-file#Game-Object-Properties-List) that allow for some basic customization. But if you really want to make the UI in your game look the way you want we recommend you check the ["Advanced" Customization with CSS](https://github.com/Jose134/VNgine/wiki/Customization#"Advanced"-Customization-with-CSS) section.
+There's some properties in the [Game Object](https://github.com/Jose134/VNgine/wiki/The-game-file#Game-Object-Properties-List) that allow for some basic customization. But if you really want to make the UI in your game look the way you want we recommend you check the ["Advanced" Customization with CSS](https://github.com/Jose134/VNgine/wiki/Customization#Advanced-Customization-with-CSS) section.
 
 ## VNgine's Logo
 
