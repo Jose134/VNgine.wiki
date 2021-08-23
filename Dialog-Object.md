@@ -1,6 +1,6 @@
 Dialog objects store the information needed to execute one part of the dialog. Every time the user clicks the next Dialog Object will be executed.
 
-## Decision Object Properties List
+## Dialog Object Properties List
 
 > - **autosave: *bool*** \
     If set to true, will save the game on the Autosave savefile.
