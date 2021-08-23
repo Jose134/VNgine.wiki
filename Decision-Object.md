@@ -1,6 +1,6 @@
 Decision objects store the information needed to execute a decision node. When one of these nodes is reached the user will be given a group of buttons to decide what path they want to take, every button corresponds to a decision object.
 
-## Dialog Object Properties List
+## DecisionObject Properties List
 
 > - **text: *String*** \
     Text to display on the button.
