@@ -1,12 +1,12 @@
 One of the biggests strengths of VNgine is that it allows you to customize every single element you can see in the screen.
 
-There's some properties in the [Game Object](https://github.com/Jose134/VNgine/wiki/The-game-file#Game-Object-Properties-List) that allow for some basic customization. But if you really want to make the UI in your game look the way you want we recommend you check the ["Advanced" Customization with CSS](https://github.com/Jose134/VNgine/wiki/Customization#Advanced-Customization-with-CSS) section.
+There are some properties in the [Game Object](https://github.com/Jose134/VNgine/wiki/The-game-file#Game-Object-Properties-List) that allow for basic customization. But if you really want to make the UI in your game look the way you want we recommend you check the ["Advanced" Customization with CSS](https://github.com/Jose134/VNgine/wiki/Customization#Advanced-Customization-with-CSS) section.
 
 ## VNgine's Logo
 
 VNgine by default shows its logo on the menu screen. You can disable it using the ``enableVNgineLogo`` property of the [Game Object](https://github.com/Jose134/VNgine/wiki/The-game-file#Game-Object-Properties-List).
 
-If you don't want to remove the logo but it doesn't look great over your background. There are both light and a dark versions available. You can choose one with the ``VNgineLogoVersion`` of the [Game Object](https://github.com/Jose134/VNgine/wiki/The-game-file#Game-Object-Properties-List).
+If you don't want to remove the logo, but it doesn't look great over your background, there are both light and dark versions available. You can choose one with the ``VNgineLogoVersion`` of the [Game Object](https://github.com/Jose134/VNgine/wiki/The-game-file#Game-Object-Properties-List).
 
 ![Logo Dark](https://github.com/Jose134/vngine/blob/main/img/Powered-by-VNgine-Dark-with-BG.png?raw=true)
 ![Logo Light](https://github.com/Jose134/vngine/blob/main/img/Powered-by-VNgine-Light-with-BG.png?raw=true)
@@ -16,9 +16,9 @@ If you don't want to remove the logo but it doesn't look great over your backgro
 
 ## Game's Title
 
-In the menu screen your game's title, defined by the ``title`` property in the [Game Object](https://github.com/Jose134/VNgine/wiki/The-game-file#Game-Object-Properties-List), will be display by default.
+In the menu screen your game's title will be displayed by default. The title is defined by the ``title`` property in the [Game Object](https://github.com/Jose134/VNgine/wiki/The-game-file#Game-Object-Properties-List).
 
-If you prefer to integrate the title in the background image of the menu, you can disable the previous text setting the ``displayTitle`` property of the [Game Object](https://github.com/Jose134/VNgine/wiki/The-game-file#Game-Object-Properties-List) to *false*.
+If you prefer to integrate the title of your game in the background image of the menu, you can disable the previous text by setting the ``displayTitle`` property of the [Game Object](https://github.com/Jose134/VNgine/wiki/The-game-file#Game-Object-Properties-List) to *false*.
 
 
 ## Backgrounds
@@ -31,7 +31,7 @@ You can assign a background image to every screen in VNgine using the following 
 - **backlogBackground**
 - **galleryBackground**
 
-As specified in the Game Object's page, the images root directory will be the *img/backgrounds* folder in the game's resources directory. Using the template structure from the [Quickstart](https://github.com/Jose134/vngine/wiki/Quickstart) page:
+As specified in the Game Object's page, the root directory for the images will be the *img/backgrounds* folder in the game's resources directory. Using the template structure from the [Quickstart](https://github.com/Jose134/vngine/wiki/Quickstart) page:
 
 - Project root/
   - engine/
@@ -86,7 +86,7 @@ The following object would set all the possible colors to their  default values,
 }
 ```
 
-If you're not sure of what color you should modify to affect an specific element we recommend you use the Inspect Element option of your browser to check its style, the color will be inside a class starting with the prefix *vngine-*.
+If you're not sure of what color you should modify to affect an specific element we recommend you use the Inspect Element option of your browser to check its style, the color will be inside a class starting with the prefix "*vngine-*".
 
 ![Inspect Element Demonstration](https://github.com/Jose134/vngine/blob/main/img/inspect-element.gif?raw=true)
 
@@ -100,7 +100,7 @@ The first option here would be to directly modify VNgine's included stylesheet, 
 
 We're going to start from the template we got by following the [Quickstart](https://github.com/Jose134/vngine/wiki/Quickstart) page.
 
-We're going to create a CSS file in our game folder called *customstyle.css*. Then, we're going to import it in the HTML file.
+First, we need to create a CSS file in our game folder called *customstyle.css*. Then, we're going to import it in the HTML file.
 
 ```html
 <head>
@@ -112,7 +112,7 @@ We're going to create a CSS file in our game folder called *customstyle.css*. Th
 </head>
 ```
 
-Now we'll open our custom stylesheet. Lets say we want to get rid of the button's border and rounded corners. For this we have to modify the vngine-btn class:
+Now we'll open our custom stylesheet. Lets say we want to get rid of the button's border and rounded corners. For this we have to modify the ``vngine-btn`` class:
 
 ```css
 /* Modify buttons */
