@@ -67,7 +67,7 @@ dialog: [
 
 By default, VNgine uses sounds from the [octave](https://github.com/scopegate/octave) library for its UI.
 
-We can override these sounds by introducing the ``uiAudio`` object in our [Game Object](https://github.com/Jose134/VNgine/wiki/The-game-file#Game-Object-Properties-List). Every property in this object correspond to a sound.
+We can override these sounds by introducing the ``uiAudio`` object in our [Game Object](https://github.com/Jose134/VNgine/wiki/The-game-file#Game-Object-Properties-List). Every property in this object corresponds to a sound.
 
 Currently the only audio sound we use is the tap sound.
 
