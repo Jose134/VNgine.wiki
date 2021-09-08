@@ -7,4 +7,4 @@ Input nodes display a dialog that will allow the player to input text. This text
     NOTE: If undefined, no message will be displayed on the dialog.
 
 > - **variable: *String*** \
-    [Game-specific variable](https://github.com/Jose134/vngine/wiki/Game-specific-variables) to which the value read will be assigned.
+    Name of the [Game-specific variable](https://github.com/Jose134/vngine/wiki/Game-specific-variables) to which the value read will be assigned.
