@@ -16,9 +16,9 @@ VNgine is nothing more than a script written in JS and a CSS stylesheet. The tar
     - [Sound effects](https://github.com/Jose134/VNgine/wiki/Sound#Sound-Effects)
     - [UI Sound effects](https://github.com/Jose134/VNgine/wiki/Sound#UI-Sound-Effects)
   - [Game-specific variables](https://github.com/Jose134/vngine/wiki/Game-specific-variables)
-    - Creating a custom variable
-    - Reading custom variables
-    - Modifying custom variables
+    - [Creating a custom variable](https://github.com/Jose134/VNgine/wiki/Game-specific-variables#creating-a-custom-variable)
+    - [Reading custom variables](https://github.com/Jose134/VNgine/wiki/Game-specific-variables#reading-custom-variables)
+    - [Modifying custom variables](https://github.com/Jose134/VNgine/wiki/Game-specific-variables#modifying-custom-variables)
   - [Customization](https://github.com/Jose134/vngine/wiki/Customization)
     - [VNgine's logo](https://github.com/Jose134/vngine/wiki/Customization#VNgines-Logo)
     - [Game's title](https://github.com/Jose134/vngine/wiki/Customization#Games-Title)
